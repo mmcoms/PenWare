@@ -117,13 +117,13 @@
     "flipper-rm": {
       "device": "Flipper Zero",
       "label": "RogueMaster",
-      "version": "RM1117-1555-26299030",
-      "publishedAt": "2026-11-17T21:06:41Z",
-      "url": "https://github.com/RogueMaster/flipperzero-firmware-wPlugins/releases/tag/RM1117-1555-26299030",
+      "version": "RM1128-1643-8b29aaa1",
+      "publishedAt": "2026-11-30T05:55:58Z",
+      "url": "https://github.com/RogueMaster/flipperzero-firmware-wPlugins/releases/tag/RM1128-1643-8b29aaa1",
       "fileUrl": null,
       "fileName": null,
       "files": [],
-      "note": "# Install GitHub Version With [WEB INSTALLER](https://lab.flipper.net/?url=https%3A%2F%2Frogue-master.net%2F%3Ffile%3DRM1117-1555-26299030.tgz&channel=RM1117-1555-26299030&version=0.420.0&target=f7) ## Thank you so much "
+      "note": "# Install GitHub Version With [WEB INSTALLER](https://lab.flipper.net/?url=https%3A%2F%2Frogue-master.net%2F%3Ffile%3DRM1128-1643-8b29aaa1.tgz&channel=RM1128-1643-8b29aaa1&version=0.420.0&target=f7) ## Thank you so much "
     },
     "freewili-stable": {
       "device": "FREE-WILi 2",
