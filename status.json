@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-11-28",
-      "publishedAt": "2026-11-28T00:24:28Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-11-28",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-11-28/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261128.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261128.zip",
+      "version": "nightly-tag-2026-12-01",
+      "publishedAt": "2026-12-01T00:28:27Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-01",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-01/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261201.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261201.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261128.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-11-28/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261128.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261201.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-01/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261201.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261128.zip · **Nightly release - 2026-11-28** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261201.zip · **Nightly release - 2026-12-01** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
@@ -214,18 +214,18 @@
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
       "label": "SquachWatch stable",
-      "version": "v1.51.0",
-      "publishedAt": "2026-11-26T20:17:15Z",
-      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.51.0",
-      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.0/nm-cyd-c5-firmware.bin",
+      "version": "v1.51.1",
+      "publishedAt": "2026-11-30T18:50:11Z",
+      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.51.1",
+      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.1/nm-cyd-c5-firmware.bin",
       "fileName": "nm-cyd-c5-firmware.bin",
       "files": [
         {
           "name": "nm-cyd-c5-firmware.bin",
-          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.0/nm-cyd-c5-firmware.bin"
+          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.1/nm-cyd-c5-firmware.bin"
         }
       ],
-      "note": "nm-cyd-c5-firmware.bin · **Let It Snow.** From December 1 to 26, the main screen snows. Flakes drift behind Squachy and in front of him, a drift piles up along the floor, three strings of lights hang across the top, and "
+      "note": "nm-cyd-c5-firmware.bin · **Bad Touch.** 1.51.0 brought the snow, and a few boards stopped listening to your fingers. Taps on the Tab5 landed in the wrong place, the T-Deck's trackball went to the wrong stop, and TIME in "
     },
     "phantom-stable": {
       "device": "Phantom",
