@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-02",
-      "publishedAt": "2026-12-02T00:27:45Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-02",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-02/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261202.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261202.zip",
+      "version": "nightly-tag-2026-12-03",
+      "publishedAt": "2026-12-03T00:30:04Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-03",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-03/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261202.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-02/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261202.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-03/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261202.zip · **Nightly release - 2026-12-02** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip · **Nightly release - 2026-12-03** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
@@ -198,18 +198,18 @@
     "marauder-v8-nightly": {
       "device": "Marauder V8",
       "label": "Nightly",
-      "version": "nightly_d9197cf",
-      "publishedAt": "2026-11-21T03:13:41Z",
-      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/nightly_d9197cf",
-      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d9197cf/esp32_marauder_v1_21_0_beta_20261121_v8.bin",
-      "fileName": "esp32_marauder_v1_21_0_beta_20261121_v8.bin",
+      "version": "nightly_d693a13",
+      "publishedAt": "2026-12-02T03:16:01Z",
+      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/nightly_d693a13",
+      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d693a13/esp32_marauder_v1_21_1_beta_20261202_v8.bin",
+      "fileName": "esp32_marauder_v1_21_1_beta_20261202_v8.bin",
       "files": [
         {
-          "name": "esp32_marauder_v1_21_0_beta_20261121_v8.bin",
-          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d9197cf/esp32_marauder_v1_21_0_beta_20261121_v8.bin"
+          "name": "esp32_marauder_v1_21_1_beta_20261202_v8.bin",
+          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d693a13/esp32_marauder_v1_21_1_beta_20261202_v8.bin"
         }
       ],
-      "note": "esp32_marauder_v1_21_0_beta_20261121_v8.bin · [justcallmekokollc.com](https://justcallmekokollc.com) > **Nightly build:** This automated prerelease is for testing and evaluation. Features and stored data may change befor"
+      "note": "esp32_marauder_v1_21_1_beta_20261202_v8.bin · [justcallmekokollc.com](https://justcallmekokollc.com) > **Nightly build:** This automated prerelease is for testing and evaluation. Features and stored data may change befor"
     },
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
@@ -246,18 +246,18 @@
     "phantom-nightly": {
       "device": "Phantom",
       "label": "Nightly",
-      "version": "nightly_d9197cf",
-      "publishedAt": "2026-11-21T03:13:41Z",
-      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/nightly_d9197cf",
-      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d9197cf/esp32_marauder_v1_21_0_beta_20261121_cyd_2432S024_guition.bin",
-      "fileName": "esp32_marauder_v1_21_0_beta_20261121_cyd_2432S024_guition.bin",
+      "version": "nightly_d693a13",
+      "publishedAt": "2026-12-02T03:16:01Z",
+      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/nightly_d693a13",
+      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d693a13/esp32_marauder_v1_21_1_beta_20261202_cyd_2432S024_guition.bin",
+      "fileName": "esp32_marauder_v1_21_1_beta_20261202_cyd_2432S024_guition.bin",
       "files": [
         {
-          "name": "esp32_marauder_v1_21_0_beta_20261121_cyd_2432S024_guition.bin",
-          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d9197cf/esp32_marauder_v1_21_0_beta_20261121_cyd_2432S024_guition.bin"
+          "name": "esp32_marauder_v1_21_1_beta_20261202_cyd_2432S024_guition.bin",
+          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/nightly_d693a13/esp32_marauder_v1_21_1_beta_20261202_cyd_2432S024_guition.bin"
         }
       ],
-      "note": "esp32_marauder_v1_21_0_beta_20261121_cyd_2432S024_guition.bin · [justcallmekokollc.com](https://justcallmekokollc.com) > **Nightly build:** This automated prerelease is for testing and evaluation. Features and stored dat"
+      "note": "esp32_marauder_v1_21_1_beta_20261202_cyd_2432S024_guition.bin · [justcallmekokollc.com](https://justcallmekokollc.com) > **Nightly build:** This automated prerelease is for testing and evaluation. Features and stored dat"
     },
     "tembed-bruce": {
       "device": "T-Embed",
