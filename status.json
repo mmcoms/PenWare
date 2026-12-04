@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-03",
-      "publishedAt": "2026-12-03T00:30:04Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-03",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-03/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
+      "version": "nightly-tag-2026-12-04",
+      "publishedAt": "2026-12-04T00:23:57Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-04",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-04/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-03/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-04/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261203.zip · **Nightly release - 2026-12-03** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip · **Nightly release - 2026-12-04** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
@@ -182,18 +182,18 @@
     "marauder-v8-stable": {
       "device": "Marauder V8",
       "label": "Stable",
-      "version": "v1.21.0",
-      "publishedAt": "2026-11-20T18:13:52Z",
-      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.21.0",
-      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.0/esp32_marauder_v1_21_0_20261120_v8.bin",
-      "fileName": "esp32_marauder_v1_21_0_20261120_v8.bin",
+      "version": "v1.21.1",
+      "publishedAt": "2026-12-03T17:44:12Z",
+      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.21.1",
+      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.1/esp32_marauder_v1_21_1_20261201_v8.bin",
+      "fileName": "esp32_marauder_v1_21_1_20261201_v8.bin",
       "files": [
         {
-          "name": "esp32_marauder_v1_21_0_20261120_v8.bin",
-          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.0/esp32_marauder_v1_21_0_20261120_v8.bin"
+          "name": "esp32_marauder_v1_21_1_20261201_v8.bin",
+          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.1/esp32_marauder_v1_21_1_20261201_v8.bin"
         }
       ],
-      "note": "esp32_marauder_v1_21_0_20261120_v8.bin · ## What's Changed * Fix beacon spam compatibility and prepare v1.20.1 by @justcallmekoko in https://github.com/justcallmekoko/ESP32Marauder/pull/1695 * Start the Waveshare C5 3.5 "
+      "note": "esp32_marauder_v1_21_1_20261201_v8.bin · ## What's Changed * Fix C5 NeoPixel timing and release v1.21.1 by @justcallmekoko in https://github.com/justcallmekoko/ESP32Marauder/pull/1716 * Promote v1.21.1 to master by @just"
     },
     "marauder-v8-nightly": {
       "device": "Marauder V8",
@@ -230,18 +230,18 @@
     "phantom-stable": {
       "device": "Phantom",
       "label": "Stable",
-      "version": "v1.21.0",
-      "publishedAt": "2026-11-20T18:13:52Z",
-      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.21.0",
-      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.0/esp32_marauder_v1_21_0_20261120_cyd_2432S024_guition.bin",
-      "fileName": "esp32_marauder_v1_21_0_20261120_cyd_2432S024_guition.bin",
+      "version": "v1.21.1",
+      "publishedAt": "2026-12-03T17:44:12Z",
+      "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/tag/v1.21.1",
+      "fileUrl": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.1/esp32_marauder_v1_21_1_20261201_cyd_2432S024_guition.bin",
+      "fileName": "esp32_marauder_v1_21_1_20261201_cyd_2432S024_guition.bin",
       "files": [
         {
-          "name": "esp32_marauder_v1_21_0_20261120_cyd_2432S024_guition.bin",
-          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.0/esp32_marauder_v1_21_0_20261120_cyd_2432S024_guition.bin"
+          "name": "esp32_marauder_v1_21_1_20261201_cyd_2432S024_guition.bin",
+          "url": "https://github.com/justcallmekoko/ESP32Marauder/releases/download/v1.21.1/esp32_marauder_v1_21_1_20261201_cyd_2432S024_guition.bin"
         }
       ],
-      "note": "esp32_marauder_v1_21_0_20261120_cyd_2432S024_guition.bin · ## What's Changed * Fix beacon spam compatibility and prepare v1.20.1 by @justcallmekoko in https://github.com/justcallmekoko/ESP32Marauder/pull/1695 * Start the"
+      "note": "esp32_marauder_v1_21_1_20261201_cyd_2432S024_guition.bin · ## What's Changed * Fix C5 NeoPixel timing and release v1.21.1 by @justcallmekoko in https://github.com/justcallmekoko/ESP32Marauder/pull/1716 * Promote v1.21.1 "
     },
     "phantom-nightly": {
       "device": "Phantom",
