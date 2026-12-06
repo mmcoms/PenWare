@@ -106,13 +106,13 @@
     "flipper-unl": {
       "device": "Flipper Zero",
       "label": "Unleashed",
-      "version": "unlshd-096",
-      "publishedAt": "2026-12-05T21:26:56Z",
-      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/tag/unlshd-096",
+      "version": "unlshd-097",
+      "publishedAt": "2026-12-06T19:20:14Z",
+      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/tag/unlshd-097",
       "fileUrl": null,
       "fileName": null,
       "files": [],
-      "note": "## Main changes - Current API: 88.30 - Apps: Build tag (**5dec2026**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev) - SubGHz: **New protocol"
+      "note": "## Main changes - Current API: 88.30 - Apps: Build tag (**5dec2026**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev) - NFC: Stop Opal, Myki a"
     },
     "flipper-rm": {
       "device": "Flipper Zero",
