@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-04",
-      "publishedAt": "2026-12-04T00:23:57Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-04",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-04/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
+      "version": "nightly-tag-2026-12-07",
+      "publishedAt": "2026-12-07T00:28:58Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-07",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-07/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261207.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261207.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-04/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261207.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-07/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261207.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261204.zip · **Nightly release - 2026-12-04** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261207.zip · **Nightly release - 2026-12-07** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
@@ -214,18 +214,18 @@
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
       "label": "SquachWatch stable",
-      "version": "v1.51.2",
-      "publishedAt": "2026-12-02T00:57:09Z",
-      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.51.2",
-      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.2/nm-cyd-c5-firmware.bin",
+      "version": "v1.52.0",
+      "publishedAt": "2026-12-07T00:09:11Z",
+      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.52.0",
+      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.52.0/nm-cyd-c5-firmware.bin",
       "fileName": "nm-cyd-c5-firmware.bin",
       "files": [
         {
           "name": "nm-cyd-c5-firmware.bin",
-          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.51.2/nm-cyd-c5-firmware.bin"
+          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.52.0/nm-cyd-c5-firmware.bin"
         }
       ],
-      "note": "nm-cyd-c5-firmware.bin · **Learning to Fly.** 1.51.1 went out to GitHub just fine and then tripped on the last step: building the browser emulator. So squachwatch.com kept handing out 1.51.0 while the fixes sat on the re"
+      "note": "nm-cyd-c5-firmware.bin · **Stray Cat Strut.** Somebody new has been hanging around behind the dumpsters. She showed up one rainy night, climbed into a cardboard box, and decided Squachy's place was hers now. Squachy has "
     },
     "phantom-stable": {
       "device": "Phantom",
