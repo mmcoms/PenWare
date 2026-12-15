@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-14",
-      "publishedAt": "2026-12-14T00:29:57Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-14",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-14/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261214.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261214.zip",
+      "version": "nightly-tag-2026-12-15",
+      "publishedAt": "2026-12-15T00:26:38Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-15",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-15/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261215.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261215.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261214.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-14/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261214.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261215.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-15/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261215.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261214.zip · **Nightly release - 2026-12-14** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261215.zip · **Nightly release - 2026-12-15** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
@@ -214,18 +214,18 @@
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
       "label": "SquachWatch stable",
-      "version": "v1.53.0",
-      "publishedAt": "2026-12-12T17:13:28Z",
-      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.53.0",
-      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.53.0/nm-cyd-c5-firmware.bin",
+      "version": "v1.54.1",
+      "publishedAt": "2026-12-14T22:12:58Z",
+      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.54.1",
+      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.54.1/nm-cyd-c5-firmware.bin",
       "fileName": "nm-cyd-c5-firmware.bin",
       "files": [
         {
           "name": "nm-cyd-c5-firmware.bin",
-          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.53.0/nm-cyd-c5-firmware.bin"
+          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.54.1/nm-cyd-c5-firmware.bin"
         }
       ],
-      "note": "nm-cyd-c5-firmware.bin · **Follow the Black Cat.** She was only ever meant to live on the CYDs. Then she found the spare room on six more boards and moved in: no SD card, no forwarding address. Squachy followed her down "
+      "note": "nm-cyd-c5-firmware.bin · **The Ghost Next Door.** On the T-Deck, the Freenove S3 boards, the MeowKit, the Wio Tracker and the C5 boards, Cold Open had a ghost: the opening static kept flickering back over Squachy all the"
     },
     "phantom-stable": {
       "device": "Phantom",
