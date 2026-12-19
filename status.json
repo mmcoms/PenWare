@@ -214,18 +214,18 @@
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
       "label": "SquachWatch stable",
-      "version": "v1.54.1",
-      "publishedAt": "2026-12-14T22:12:58Z",
-      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.54.1",
-      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.54.1/nm-cyd-c5-firmware.bin",
+      "version": "v1.55.1",
+      "publishedAt": "2026-12-19T01:24:44Z",
+      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.55.1",
+      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.1/nm-cyd-c5-firmware.bin",
       "fileName": "nm-cyd-c5-firmware.bin",
       "files": [
         {
           "name": "nm-cyd-c5-firmware.bin",
-          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.54.1/nm-cyd-c5-firmware.bin"
+          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.1/nm-cyd-c5-firmware.bin"
         }
       ],
-      "note": "nm-cyd-c5-firmware.bin · **The Ghost Next Door.** On the T-Deck, the Freenove S3 boards, the MeowKit, the Wio Tracker and the C5 boards, Cold Open had a ghost: the opening static kept flickering back over Squachy all the"
+      "note": "nm-cyd-c5-firmware.bin · **Space Ghost Coast to Coast.** Squachy got a desk, a staff of ten, a sponsor list nobody asked for and a time slot. Press MODE once and you're watching **NEWSROOM**: a late-night newscast where "
     },
     "phantom-stable": {
       "device": "Phantom",
