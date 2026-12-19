@@ -214,15 +214,15 @@
     "nm-cyd-c5-squachwatch": {
       "device": "NM-CYD-C5 (SquachWatch)",
       "label": "SquachWatch stable",
-      "version": "v1.55.1",
-      "publishedAt": "2026-12-19T01:24:44Z",
-      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.55.1",
-      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.1/nm-cyd-c5-firmware.bin",
+      "version": "v1.55.2",
+      "publishedAt": "2026-12-19T18:16:00Z",
+      "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/tag/v1.55.2",
+      "fileUrl": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.2/nm-cyd-c5-firmware.bin",
       "fileName": "nm-cyd-c5-firmware.bin",
       "files": [
         {
           "name": "nm-cyd-c5-firmware.bin",
-          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.1/nm-cyd-c5-firmware.bin"
+          "url": "https://github.com/skizzophrenic/SquachWatch-CYD/releases/download/v1.55.2/nm-cyd-c5-firmware.bin"
         }
       ],
       "note": "nm-cyd-c5-firmware.bin · **Space Ghost Coast to Coast.** Squachy got a desk, a staff of ten, a sponsor list nobody asked for and a time slot. Press MODE once and you're watching **NEWSROOM**: a late-night newscast where "
