@@ -106,13 +106,13 @@
     "flipper-unl": {
       "device": "Flipper Zero",
       "label": "Unleashed",
-      "version": "unlshd-097",
-      "publishedAt": "2026-12-06T19:20:14Z",
-      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/tag/unlshd-097",
+      "version": "unlshd-098",
+      "publishedAt": "2026-12-19T23:40:59Z",
+      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/tag/unlshd-098",
       "fileUrl": null,
       "fileName": null,
       "files": [],
-      "note": "## Main changes - Current API: 88.30 - Apps: Build tag (**5dec2026**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev) - NFC: Stop Opal, Myki a"
+      "note": "## Main changes - Current API: 88.39 - Apps: Build tag (**19dec2026p2**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev) - GUI: Add reusable `"
     },
     "flipper-rm": {
       "device": "Flipper Zero",
@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-19",
-      "publishedAt": "2026-12-19T11:21:22Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-19",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-19/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261219.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261219.zip",
+      "version": "nightly-tag-2026-12-20",
+      "publishedAt": "2026-12-20T00:28:01Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-20",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-20/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261220.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261220.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261219.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-19/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261219.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261220.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-20/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261220.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261219.zip · **Nightly release - 2026-12-19** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261220.zip · **Nightly release - 2026-12-20** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
