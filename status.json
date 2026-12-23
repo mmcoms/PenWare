@@ -139,18 +139,18 @@
     "mayhem-stable": {
       "device": "HackRF Pro H4M",
       "label": "Stable",
-      "version": "v2.4.0",
-      "publishedAt": "2026-03-24T09:54:49Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/v2.4.0",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/v2.4.0/COPY_TO_SDCARD_hpro_mayhem_v2.4.0.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_v2.4.0.zip",
+      "version": "v3.0.0",
+      "publishedAt": "2026-12-23T17:26:40Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/v3.0.0",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/v3.0.0/COPY_TO_SDCARD_hpro_mayhem_v3.0.0.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_v3.0.0.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_v2.4.0.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/v2.4.0/COPY_TO_SDCARD_hpro_mayhem_v2.4.0.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_v3.0.0.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/v3.0.0/COPY_TO_SDCARD_hpro_mayhem_v3.0.0.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_v2.4.0.zip · # Stable release - v2.4.0 ## 🆕 HackRF Pro (PRALINE) Support Mayhem now officially supports the **HackRF Pro**! This includes iCE40 FPGA bitstream loading, MAX2831 transceiver driv"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_v3.0.0.zip · # Stable release - v3.0.0 Mayhem **v3.0.0** is a massive milestone release featuring **over 30 new applications**, **Stereo FM (WFM) & RDS**, **DAB+ digital radio**, **Meteor-M LRP"
     },
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
