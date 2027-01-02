@@ -155,18 +155,18 @@
     "mayhem-nightly": {
       "device": "HackRF Pro H4M",
       "label": "Nightly",
-      "version": "nightly-tag-2026-12-31",
-      "publishedAt": "2026-12-31T00:24:58Z",
-      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2026-12-31",
-      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-31/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261231.zip",
-      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261231.zip",
+      "version": "nightly-tag-2027-01-02",
+      "publishedAt": "2027-01-02T00:29:04Z",
+      "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2027-01-02",
+      "fileUrl": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2027-01-02/COPY_TO_SDCARD_hpro_mayhem_nightly_n_270102.zip",
+      "fileName": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_270102.zip",
       "files": [
         {
-          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261231.zip",
-          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2026-12-31/COPY_TO_SDCARD_hpro_mayhem_nightly_n_261231.zip"
+          "name": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_270102.zip",
+          "url": "https://github.com/portapack-mayhem/mayhem-firmware/releases/download/nightly-tag-2027-01-02/COPY_TO_SDCARD_hpro_mayhem_nightly_n_270102.zip"
         }
       ],
-      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_261231.zip · **Nightly release - 2026-12-31** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
+      "note": "COPY_TO_SDCARD_hpro_mayhem_nightly_n_270102.zip · **Nightly release - 2027-01-02** This build is the latest and greatest, although may not be the most stable as this is a nightly release. ## Release notes ### Revision (n"
     },
     "halehound-stable": {
       "device": "HaleHound",
